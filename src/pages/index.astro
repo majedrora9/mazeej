@@ -3,36 +3,72 @@
 <head>
   <meta charset="UTF-8">
   <script src="https://cdn.tailwindcss.com"></script>
+
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Tajawal', sans-serif;
+    }
+  </style>
+
   <title>Mazeej Store</title>
 </head>
 
-<body class="bg-gradient-to-br from-[#0a3d2d] to-[#06281d] text-[#f5deb3] font-sans">
+<body class="bg-gradient-to-br from-[#0a3d2d] to-[#06281d] text-[#f5deb3]">
 
-  <nav class="flex justify-between items-center px-10 py-6 border-b border-[#f5deb3]/20">
-    <div class="text-2xl font-bold">مـزيــج | MAZEEJ</div>
-    <div class="space-x-6">
-      <a class="hover:opacity-70" href="#">الرئيسية</a>
-      <a class="hover:opacity-70" href="#">المتجر</a>
-      <a class="hover:opacity-70" href="#">من نحن</a>
-      <a class="hover:opacity-70" href="#">تواصل</a>
-    </div>
-  </nav>
+<!-- NAV -->
+<nav class="flex justify-between items-center px-10 py-6 border-b border-[#f5deb3]/20">
+  <div class="text-2xl font-bold">مـزيــج | MAZEEJ</div>
 
-  <section class="text-center py-24 px-6">
-    <h1 class="text-5xl font-bold mb-6">مرحبًا بك في مزيج ستور</h1>
-    <p class="max-w-2xl mx-auto text-lg opacity-90">
-      منتجات مختارة بعناية، تصميم أنيق وتجربة تسوق بسيطة.
+  <div class="flex gap-8 text-lg">
+    <a class="hover:opacity-70 transition" href="#">الرئيسية</a>
+    <a class="hover:opacity-70 transition" href="#">المتجر</a>
+    <a class="hover:opacity-70 transition" href="#">من نحن</a>
+    <a class="hover:opacity-70 transition" href="#">تواصل</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="min-h-[70vh] flex items-center justify-center text-center px-6">
+  <div class="max-w-3xl">
+    <h1 class="text-5xl md:text-6xl font-bold mb-6 leading-tight">
+      مرحبًا بك في مزيج ستور
+    </h1>
+
+    <p class="text-lg md:text-xl opacity-90 leading-loose">
+      منتجات مختارة بعناية، تصميم أنيق وتجربة تسوق بسيطة تجمع الجودة والذوق في مكان واحد.
     </p>
 
-    <div class="mt-10 flex justify-center gap-4">
-      <a class="bg-[#f5deb3] text-[#0a3d2d] px-6 py-3 rounded-xl font-bold hover:scale-105 transition" href="#">
+    <div class="mt-10 flex justify-center gap-5 flex-wrap">
+      <a class="bg-[#f5deb3] text-[#0a3d2d] px-8 py-3 rounded-xl font-bold hover:scale-105 transition" href="#">
         تسوّق الآن
       </a>
-      <a class="border border-[#f5deb3] px-6 py-3 rounded-xl hover:scale-105 transition" href="#">
+
+      <a class="border border-[#f5deb3] px-8 py-3 rounded-xl hover:scale-105 transition" href="#">
         استكشف المنتجات
       </a>
     </div>
-  </section>
+  </div>
+</section>
+
+<!-- CARDS -->
+<section class="grid md:grid-cols-3 gap-6 px-10 pb-16">
+  <div class="bg-white/5 border border-[#f5deb3]/20 p-6 rounded-2xl">
+    <h3 class="text-xl font-bold mb-2">جودة مضمونة</h3>
+    <p class="opacity-90">منتجات مختارة بعناية عالية.</p>
+  </div>
+
+  <div class="bg-white/5 border border-[#f5deb3]/20 p-6 rounded-2xl">
+    <h3 class="text-xl font-bold mb-2">شحن سريع</h3>
+    <p class="opacity-90">توصيل سريع وآمن.</p>
+  </div>
+
+  <div class="bg-white/5 border border-[#f5deb3]/20 p-6 rounded-2xl">
+    <h3 class="text-xl font-bold mb-2">دعم مباشر</h3>
+    <p class="opacity-90">خدمة عملاء سهلة وسريعة.</p>
+  </div>
+</section>
 
 </body>
 </html>
